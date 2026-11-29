@@ -72,15 +72,15 @@ const PROJECT_TYPES_EN = [
 const PROJECT_TYPES_DE = [
   {
     title: 'Komplexe Renovierung',
-    body: 'Das Zuhause ist oft Ihr wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für Sie und Ihre Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa.',
+    body: 'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa.',
   },
   {
     title: 'Interieur-Upgrade',
-    body: 'Von der Materialwahl bis zum finalen Styling bringen wir taktile Energie in einen Raum — durch emotionale Materialkombinationen und lebendige Paletten. Unsere Erfahrung ermöglicht präzise Umfangsdefinitionen und Entscheidungen, die kostspielige Fehler vermeiden. Manchmal verändert die Neugestaltung von Teilen des Raums alles. Wir verleihen bereits guter Substanz Persönlichkeit — damit der Ort am Ende unverwechselbar Ihres ist.',
+    body: 'Von der Materialwahl bis zum finalen Styling bringen wir taktile Energie in einen Raum — durch emotionale Materialkombinationen und lebendige Paletten. Unsere Erfahrung ermöglicht präzise Umfangsdefinitionen und Entscheidungen, die kostspielige Fehler vermeiden. Manchmal verändert die Neugestaltung von Teilen des Raums alles. Wir verleihen bereits guter Substanz Persönlichkeit — damit der Ort am Ende unverwechselbar deins ist.',
   },
   {
     title: 'Vollständige Kuration',
-    body: 'Wir kuratieren und beschaffen alles in Ihrem Namen — vom Sofa über Leuchten bis hin zu Kunstwerken und Dekorationselementen. Das kann bedeuten, ausgewählte Bestandsstücke mit neuen Funden zu vereinen — lokal in Auftrag gegeben oder weltweit beschafft — um einzigartige Kompositionen im gesamten Zuhause zu schaffen. Bei Neubauten oder neu erworbenen Räumen erarbeiten wir ein vollständiges Einrichtungs- und Dekorationskonzept auf Basis einer definierten kreativen Ausrichtung und übernehmen die gesamte Beschaffung.',
+    body: 'Wir kuratieren und beschaffen alles in deinem Namen — vom Sofa über Leuchten bis hin zu Kunstwerken und Dekorationselementen. Das kann bedeuten, ausgewählte Bestandsstücke mit neuen Funden zu vereinen — lokal in Auftrag gegeben oder weltweit beschafft — um einzigartige Kompositionen im gesamten Zuhause zu schaffen. Bei Neubauten oder neu erworbenen Räumen erarbeiten wir ein vollständiges Einrichtungs- und Dekorationskonzept auf Basis einer definierten kreativen Ausrichtung und übernehmen die gesamte Beschaffung.',
   },
 ]
 
