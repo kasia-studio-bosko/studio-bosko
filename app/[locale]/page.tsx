@@ -114,10 +114,11 @@ export default async function HomePage({
     getHomepageContent(locale),
   ])
 
-  // Always use translation values for H1 and body — Sanity CMS fields are ignored here
-  // to ensure the correct short/long split regardless of how CMS content is stored.
-  const introH1        = t('introH1')    // short: "Interior design studio based in Berlin and working across Europe."
-  const introBody      = t('introBody')  // long:  "Personality-driven interiors layered with character…"
+  // H1 stays the short location line from translations (SEO).
+  // Intro paragraph = CMS Hero Headline + Hero Body, falling back to translations.
+  const introH1   = t('introH1')    // short: "Interior design studio based in Berlin and working across Europe."
+  const cmsIntro  = [sanity?.heroHeadline, sanity?.heroBody].filter(Boolean).join(' ')
+  const introBody = cmsIntro || t('introBody')
   const offeringBodyFull = sanity?.offeringBody ?? t('offeringBodyFull')
 
   // Testimonial — Sanity first, translation fallback
