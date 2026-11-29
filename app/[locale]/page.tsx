@@ -203,9 +203,6 @@ export default async function HomePage({
       <section className="flex w-full" aria-label="Selected Work">
         {/* Left sticky label panel — desktop only; aria-hidden because the mobile heading below is the semantic one */}
         <div className="hidden md:flex w-[32%] sticky top-0 h-screen bg-[#d4cbc0] flex-col justify-center pl-14 pr-8" aria-hidden="true">
-          <p className="font-cadiz text-[11px] tracking-[0.2em] uppercase text-[#2d1d17]/50 mb-3">
-            {t('selectedWorkSubheading')}
-          </p>
           {/* Presentational only — aria-hidden parent means this is invisible to screen readers */}
           <p className="font-signifier font-normal text-[50px] text-[#2d1d17] mb-6 leading-[60px]">
             {sanity?.selectedWorkLabel ?? t('selectedWork')}
@@ -222,9 +219,6 @@ export default async function HomePage({
         <div className="w-full md:w-[68%]">
           {/* Mobile heading */}
           <div className="md:hidden bg-[#d4cbc0] px-8 py-12">
-            <p className="font-cadiz text-[11px] tracking-[0.2em] uppercase text-[#2d1d17]/50 mb-3">
-              {t('selectedWorkSubheading')}
-            </p>
             <h2 className="font-signifier font-normal text-[32px] leading-[40px] md:text-[50px] md:leading-[60px] text-[#2d1d17] mb-4">
               {sanity?.selectedWorkLabel ?? t('selectedWork')}
             </h2>
