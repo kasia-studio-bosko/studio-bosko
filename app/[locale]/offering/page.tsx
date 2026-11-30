@@ -72,7 +72,7 @@ const PROJECT_TYPES_EN = [
 const PROJECT_TYPES_DE = [
   {
     title: 'Komplexe Renovierung',
-    body: 'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa.',
+    body: 'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Raumplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa.',
   },
   {
     title: 'Interieur-Upgrade',

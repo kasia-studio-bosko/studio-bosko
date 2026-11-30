@@ -10,7 +10,7 @@
     "closeMenu": "Menü schließen"
   },
   "home": {
-    "heroTagline": "Innenarchitektur Studio",
+    "heroTagline": "Interior-Design-Studio",
     "heroLocation": "Berlin & Warschau",
     "heroBody": "Wir verbinden Raumplanung mit emotionaler Kuration und gestalten Zuhause, die so mühelos wirken wie sie durchdacht sind.",
     "heroCtaProjects": "Projekte ansehen",
@@ -18,10 +18,10 @@
     "featuredProjectsHeading": "Ausgewählte Projekte",
     "featuredProjectsSubheading": "Aktuelle Innenräume",
     "aboutHeading": "Ein Studio für Räume, die sich wie Zuhause anfühlen",
-    "aboutBody": "Studio Bosko ist das Büro von Kasia Kronberger, einer Innenarchitektin, die in Berlin, Warschau und ganz Europa tätig ist. Wir arbeiten an Gesamtprojekten im Wohnbereich — von der Konzeption bis zur Fertigstellung.",
+    "aboutBody": "Studio Bosko ist das Büro von Kasia Kronberger, einer Interior Designerin, die in Berlin, Warschau und ganz Europa tätig ist. Wir arbeiten an Gesamtprojekten im Wohnbereich — von der Konzeption bis zur Fertigstellung.",
     "aboutCta": "Über das Studio",
     "offeringHeading": "Leistungen",
-    "offeringBody": "Ganzheitliche Innenarchitektur für Wohnräume, vom ersten Konzept über Planung bis hin zur Bauleitung und Styling.",
+    "offeringBody": "Ganzheitliches Interior Design für Wohnräume, vom ersten Konzept über Planung bis hin zur Bauleitung und Styling.",
     "offeringCta": "Unsere Leistungen",
     "pressHeading": "In der Presse",
     "pressIntro": "Studio Bosko wurde 2025 in die AD100-Liste aufgenommen.",
@@ -33,30 +33,30 @@
     "selectedWork": "Ausgewählte Projekte",
     "selectedWorkSubheading": "Aktuelle Innenräume",
     "seeAllProjects": "Alle Projekte",
-    "introH1": "Innenarchitektur-Studio mit Sitz in Berlin, tätig in ganz Europa.",
+    "introH1": "Interior-Design-Studio mit Sitz in Berlin, tätig in ganz Europa.",
     "introBody": "Räume mit Persönlichkeit, vielschichtig und voller Kultur, Witz und Leichtigkeit. Wir verbinden präzise Raumplanung mit unerwarteten Materialfunden. So entstehen Wohnungen, die kunstvoll und persönlich sind und dazu passen, wie du wirklich lebst.",
-    "offeringBodyFull": "Studio Bosko ist ein Berliner Innenarchitekturstudio, das umfassende Wohnprojekte in ganz Europa realisiert — von historischen Sanierungen und hochwertigen Neubauten in Berlin und Warschau bis hin zu kompletten Innenarchitektur- und Einrichtungskonzepten in Deutschland, Österreich und darüber hinaus. Das von Kasia Kronberger gegründete Studio konzentriert sich auf individuelle Wohn- und Boutique-Gewerbeprojekte.",
+    "offeringBodyFull": "Studio Bosko ist ein Berliner Interior-Design-Studio, das umfassende Wohnprojekte in ganz Europa realisiert — von historischen Sanierungen und hochwertigen Neubauten in Berlin und Warschau bis hin zu kompletten Interior-Design- und Einrichtungskonzepten in Deutschland, Österreich und darüber hinaus. Das von Kasia Kronberger gegründete Studio konzentriert sich auf individuelle Wohn- und Boutique-Gewerbeprojekte.",
     "offeringCtaLearn": "Unser Angebot entdecken",
-    "testimonialQuote": "\"Dank der Rundum-Betreuung durch Studio Bosko konnten wir uns zurücklehnen und unser schönes Zuhause genießen. Anfangs waren wir unsicher, ob Innenarchitektur den Aufwand wert ist — heute zweifeln wir keine Sekunde daran, dass sie den Wert unserer Wohnung gesteigert und unser Wohlbefinden verbessert hat.\"",
+    "testimonialQuote": "\"Dank der Rundum-Betreuung durch Studio Bosko konnten wir uns zurücklehnen und unser schönes Zuhause genießen. Anfangs waren wir unsicher, ob Interior Design den Aufwand wert ist — heute zweifeln wir keine Sekunde daran, dass sie den Wert unserer Wohnung gesteigert und unser Wohlbefinden verbessert hat.\"",
     "testimonialAttribution": "Lana, Hausbesitzerin und Tech-Managerin",
     "ctaBodyFull": "Wir nehmen jährlich eine begrenzte Anzahl an Projekten an. Wenn du an einer Renovierung oder einem neuen Zuhause arbeitest — wir freuen uns, davon zu hören.",
     "ctaConsultation": "Erzähl uns von deinem Projekt"
   },
   "studio": {
-    "metaTitle": "Über Studio Bosko — Innenarchitektin Kasia Kronberger, Berlin",
-    "metaDescription": "AD100-ausgezeichnetes Innenarchitektur-Studio unter der Leitung von Kasia Kronberger. Berlin-basiert, international tätig. Räume mit Persönlichkeit und kuratorischer Präzision.",
+    "metaTitle": "Über Studio Bosko — Interior Designerin Kasia Kronberger, Berlin",
+    "metaDescription": "AD100-ausgezeichnetes Interior-Design-Studio unter der Leitung von Kasia Kronberger. Berlin-basiert, international tätig. Räume mit Persönlichkeit und kuratorischer Präzision.",
     "heroHeading": "Über das Studio",
-    "intro": "Studio Bosko ist das Büro von Kasia Kronberger, einer in Berlin ansässigen Innenarchitektin.",
+    "intro": "Studio Bosko ist das Büro von Kasia Kronberger, einer in Berlin ansässigen Interior Designerin.",
     "body1": "Wir arbeiten an Gesamtprojekten im Wohnbereich in Berlin, Warschau und ganz Europa — von der ersten Konzeption über die Bauleitung bis hin zum finalen Styling.",
     "body2": "Unser Ansatz basiert auf sorgfältigem Zuhören. Jedes Projekt beginnt mit einem tiefen Verständnis dafür, wie unsere Kunden leben, was sie lieben und wonach sie streben. Daraus entstehen Räume, die persönlich, durchdacht und dauerhaft sind.",
-    "body3": "Kasia studierte Innenarchitektur in Warschau und arbeitete in Studios in Paris und Berlin, bevor sie Studio Bosko 2018 gründete.",
+    "body3": "Kasia studierte Interior Design in Warschau und arbeitete in Studios in Paris und Berlin, bevor sie Studio Bosko 2018 gründete.",
     "awardsHeading": "Auszeichnungen",
     "award1": "AD100, Architectural Digest — 2025",
     "award2": "Vorgestellt in Vogue, AD Germany, Domino, est living",
     "collaborationsHeading": "Kooperationen & Lieferanten",
     "headline": "Wir gestalten Räume mit Persönlichkeit — mit kuratorischem Instinkt und kompromissloser Klarheit.",
     "aboutHeading": "Studio",
-    "aboutBody1": "Als AD100-ausgezeichnetes Innenarchitektur-Studio — nominiert von Architectural Digest Polska 2025 — arbeiten wir für Auftraggeber, die Kunst, Kultur und Handwerkskunst wirklich schätzen. Wir entwerfen vielschichtige, charakterstarke Zuhause mit einer klaren Haltung — selbstbewusst, kuratiert, unverwechselbar. Unsere Arbeit verbindet hochkarätiges Design mit gelebter Leichtigkeit. Räume, die so selbstverständlich wirken wie sie sorgfältig gedacht sind. Ein Gespür für künstlerischen Charakter durchzieht alles, was wir kuratieren — und formt Zuhause, die nicht nur schön aussehen, sondern tief persönlich sind.",
+    "aboutBody1": "Als AD100-ausgezeichnetes Interior-Design-Studio — nominiert von Architectural Digest Polska 2025 — arbeiten wir für Auftraggeber, die Kunst, Kultur und Handwerkskunst wirklich schätzen. Wir entwerfen vielschichtige, charakterstarke Zuhause mit einer klaren Haltung — selbstbewusst, kuratiert, unverwechselbar. Unsere Arbeit verbindet hochkarätiges Design mit gelebter Leichtigkeit. Räume, die so selbstverständlich wirken wie sie sorgfältig gedacht sind. Ein Gespür für künstlerischen Charakter durchzieht alles, was wir kuratieren — und formt Zuhause, die nicht nur schön aussehen, sondern tief persönlich sind.",
     "aboutBody2": "Praktikabilität und Alltagstauglichkeit sind uns ebenso wichtig. Jedes unserer Projekte ist vollständig individuell gestaltet — für das Leben, wie es wirklich gelebt wird. Denn großes Design wird nicht nur gesehen. Es wird gespürt.",
     "aboutBody3": "Unter der Leitung von Kasia Kronberger vereint Studio Bosko strukturelle Präzision mit intuitiver Kuration. Kasias Hintergrund umfasst Business und Trendforschung sowie internationale Designerfahrung in London, Florenz, Barcelona und Brüssel. Ihre Arbeit trägt eine globale Sensibilität — Handwerkskunst der Gegenwart trifft historische Referenzen und bewusste Spannung. Räume, die Gespräche auslösen: reich an Persönlichkeit, gewollten Kontrasten und emotionaler Dichte — ohne je inszeniert zu wirken.",
     "ethosHeading": "Haltung",
@@ -73,10 +73,10 @@
     "testimonialAttribution": "Yellowtrace"
   },
   "offering": {
-    "metaTitle": "Innenarchitektur-Leistungen — Wohnprojekte aus einer Hand | Studio Bosko",
-    "metaDescription": "Full-Service Innenarchitektur: Raumplanung, Materialspezifikation, Beschaffung, Kunstkuration und Baubegleitung. Berlin, Warschau, Wien und europaweit.",
+    "metaTitle": "Interior-Design-Leistungen — Wohnprojekte aus einer Hand | Studio Bosko",
+    "metaDescription": "Full-Service Interior Design: Raumplanung, Materialspezifikation, Beschaffung, Kunstkuration und Baubegleitung. Berlin, Warschau, Wien und europaweit.",
     "heroHeading": "Unsere Leistungen",
-    "heroSubheading": "Ganzheitliche Innenarchitektur für Wohnräume",
+    "heroSubheading": "Ganzheitliches Interior Design für Wohnräume",
     "service1Title": "Konzept & Vision",
     "service1Body": "Wir beginnen jedes Projekt mit einem gründlichen Briefing-Prozess — um zu verstehen, wie du lebst, was du liebst und wie sich dein Zuhause anfühlen soll. Daraus entwickeln wir ein klares Designkonzept: eine räumliche Vision, Materialpalette und Stimmung, die alle Entscheidungen leitet.",
     "service2Title": "Designentwicklung",
@@ -91,11 +91,11 @@
     "processBody": "Jedes Projekt ist einzigartig, aber unser Prozess ist konsistent: gründlich am Anfang, präzise in der Mitte, persönlich am Ende.",
     "cta": "Dein Projekt beginnen",
     "ctaBody": "Wir nehmen pro Jahr eine begrenzte Anzahl von Projekten an.",
-    "headline": "Full-Service Innenarchitektur — mit Sitz in Berlin und Warschau, tätig in ganz Europa.",
+    "headline": "Full-Service Interior Design — mit Sitz in Berlin und Warschau, tätig in ganz Europa.",
     "mainBody1": "Wir spezialisieren uns auf vollständige Wohnprojekte und begleiten jeden Prozessschritt mit Sorgfalt und Klarheit. Du brauchst einen Partner, der deinen persönlichen Stil versteht und ihn in ein unverwechselbares, zeitloses Interieur übersetzt — ohne operativen Aufwand deinerseits. Mit unserem Gespür für emotionale Zusammenhänge und unternehmerischem Denken übersetzen wir Visionen in Wirklichkeit.",
     "scopeHeading": "Unser Leistungsumfang umfasst:",
     "scopeItems": [
-      "Innenarchitektur und Raumplanung",
+      "Raumkonzept und Raumplanung",
       "Entwurfsplanung, Material- und Ausstattungsspezifikation",
       "Ausführungszeichnungen und Möbelspezifikationen",
       "Möbelauswahl und Beschaffung",
@@ -113,7 +113,7 @@
     "projectTypes": [
       {
         "title": "Komplexe Renovierung",
-        "body": "Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa."
+        "body": "Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Raumplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserem lösungsorientierten Ansatz und einem vertrauensvollen internationalen Netzwerk aus Handwerkern realisieren wir Projekte in ganz Europa."
       },
       {
         "title": "Interieur-Aufwertung",
@@ -132,7 +132,7 @@
     "metaTitle": "Ausgewählte Projekte | Studio Bosko",
     "metaDescription": "Projektportfolio von Studio Bosko — Penthouse-Renovierungen, Neubauprojekte und vollständige Einrichtungskonzepte in Berlin, Warschau und Wien.",
     "heroHeading": "Ausgewählte Projekte",
-    "heroSubheading": "Vollständige Innenarchitekturprojekte in Berlin, Warschau und Europaweit",
+    "heroSubheading": "Vollständige Interior-Design-Projekte in Berlin, Warschau und Europaweit",
     "filterAll": "Alle",
     "filterResidential": "Wohnen",
     "filterApartment": "Apartment",
@@ -176,7 +176,7 @@
     "ctaButton": "Anfragen →"
   },
   "inquire": {
-    "metaTitle": "Innenarchitektur-Projekt anfragen | Studio Bosko",
+    "metaTitle": "Interior-Design-Projekt anfragen | Studio Bosko",
     "metaDescription": "Starte ein Gespräch mit Studio Bosko. Wir nehmen neue Wohnprojekte in Berlin, Warschau, Wien und ganz Europa für Winter 2027 an.",
     "heroHeading": "Wir freuen uns auf Anfragen für Winter 2027 und darüber hinaus.",
     "heroBody": "Danke für dein Interesse. Teile uns unten die Details mit — wir melden uns innerhalb von 24–48 Stunden.",
@@ -212,7 +212,7 @@
     "ctaButton": "Projekt starten"
   },
   "footer": {
-    "tagline": "Innenarchitektur Studio",
+    "tagline": "Interior-Design-Studio",
     "location": "Berlin & Warschau",
     "instagram": "Instagram",
     "inquire": "Anfrage",
@@ -227,8 +227,8 @@
     "viewProjects": "Projekte ansehen"
   },
   "meta": {
-    "siteTitle": "Studio Bosko — Innenarchitektur Studio Berlin & Warschau",
-    "siteDescription": "Umfassende Wohnraum-Innenarchitektur von Studio Bosko — Berlin, Warschau & Wien. Charakterstarke Zuhause für anspruchsvolle Auftraggeber. AD100 Polska 2025.",
-    "homeTitle": "Studio Bosko — Innenarchitektur Studio Berlin & Warschau"
+    "siteTitle": "Studio Bosko — Interior-Design-Studio Berlin & Warschau",
+    "siteDescription": "Umfassendes Interior Design für Wohnräume von Studio Bosko — Berlin, Warschau & Wien. Charakterstarke Zuhause für anspruchsvolle Auftraggeber. AD100 Polska 2025.",
+    "homeTitle": "Studio Bosko — Interior-Design-Studio Berlin & Warschau"
   }
 }
