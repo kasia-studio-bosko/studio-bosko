@@ -59,7 +59,7 @@ Eine warme Palette — getragen von verschiedenen Holzarten (Eiche, Teak, Palisa
 Ciepła paleta dzięki obecności różnych rodzajów drewna (dąb, teak, palisander) sprawia, że jasne odcienie i faktury wyskakują przez eksperymentalne traktowanie drewna i mixy materiałów.`,
   },
   'casa-norte': {
-    de: `Ein durchdachtes Innenarchitekturprojekt für eine Wohnung in Berlin Charlottenburg. Studio Bosko hat alle Oberflächen, Einbauten und die Einrichtung durchgängig geplant und spezifiziert — einschließlich des charakteristischen Badezimmers in Roségold-Mikrozement.
+    de: `Ein durchdachtes Interior-Design-Projekt für eine Wohnung in Berlin Charlottenburg. Studio Bosko hat alle Oberflächen, Einbauten und die Einrichtung durchgängig geplant und spezifiziert — einschließlich des charakteristischen Badezimmers in Roségold-Mikrozement.
 
 Ein raffiniertes, persönlichkeitsstarkes Wohninterieur im Westen Berlins.`,
     pl: `Przemyślany projekt aranżacji wnętrz dla mieszkania w berlińskim Charlottenburgu. Studio Bosko zaprojektowało i określiło wszystkie wykończenia, zabudowę i wyposażenie — w tym charakterystyczną łazienkę w różowym mikrocemencie.

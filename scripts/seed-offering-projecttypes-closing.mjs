@@ -41,7 +41,7 @@ const client = createClient({
 
 // Full replacement text (existing paragraph + restored closing sentence(s)).
 const body_de_k38 =
-  'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserer Problemlösungsfreude und einem verlässlichen internationalen Netzwerk an Handwerkern realisieren wir Projekte in ganz Europa.'
+  'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Raumplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet. Dank unserer Erfahrung, unserer Problemlösungsfreude und einem verlässlichen internationalen Netzwerk an Handwerkern realisieren wir Projekte in ganz Europa.'
 
 const body_de_k39 =
   'Von der Materialwahl bis zum finalen Styling bringen wir taktile Energie in einen Raum — durch emotionale Materialkombinationen und lebendige Paletten. Unsere Erfahrung ermöglicht präzise Umfangsdefinitionen und Entscheidungen, die kostspielige Fehler vermeiden. Manchmal reicht es schon, einzelne Bereiche neu zu denken. Wir bringen Persönlichkeit in bereits gute Bausubstanz, damit der Ort am Ende wirklich deiner wird.'
