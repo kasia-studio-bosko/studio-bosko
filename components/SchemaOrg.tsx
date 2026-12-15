@@ -33,6 +33,7 @@ export default function SchemaOrg({ locale }: { locale: string }) {
           sameAs: [
             'https://www.instagram.com/studio.bosko/',
             'https://architecturaldigest.pl/ad100-2025-lista-najwazniejszych-architektow-i-projektantow-z-polski-i-ze-swiata/',
+            'https://architecturaldigest.pl/ad100-2027/',
           ],
         },
         address: {
@@ -106,6 +107,7 @@ export default function SchemaOrg({ locale }: { locale: string }) {
           'https://www.instagram.com/studio.bosko/',
           'https://maps.google.com/?cid=16133170296611053217',
           'https://architecturaldigest.pl/ad100-2025-lista-najwazniejszych-architektow-i-projektantow-z-polski-i-ze-swiata/',
+          'https://architecturaldigest.pl/ad100-2027/',
         ],
         subjectOf: [
           { '@type': 'Book', name: 'Penthouse Syndrome', datePublished: '2026', publisher: { '@type': 'Organization', name: 'gestalten' } },
@@ -123,6 +125,7 @@ export default function SchemaOrg({ locale }: { locale: string }) {
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/dachgeschosswohnung-mit-baumhaus-flair-familienzuhause-bunt-berlin' },
           { '@type': 'Article', url: 'https://www.admiddleeast.com/story/this-earthy-toned-apartment-in-berlin-comes-alive-with-pops-of-colour' },
           { '@type': 'Article', url: 'https://architecturaldigest.pl/ad100-2025-lista-najwazniejszych-architektow-i-projektantow-z-polski-i-ze-swiata/' },
+          { '@type': 'Article', url: 'https://architecturaldigest.pl/ad100-2027/' },
           { '@type': 'Article', url: 'https://www.architecturaldigest.com/gallery/this-berlin-penthouse-uses-color-to-create-a-vibrant-impact' },
           { '@type': 'Article', url: 'https://www.revistaad.es/galerias/este-atico-en-berlin-apuesta-por-el-color-como-lenguaje-emocional' },
           { '@type': 'Article', url: 'https://www.elledecoration.co.uk/inspiration/bathrooms/a62364616/bathroom-sprawl-trend/' },
