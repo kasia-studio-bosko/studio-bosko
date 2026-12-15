@@ -13,7 +13,7 @@ export default function SchemaOrg({ locale }: { locale: string }) {
         name: 'Studio Bosko',
         alternateName: 'Bosko Studio',
         description:
-          'High-end interior designer in Berlin, led by Kasia Kronberger and named to the AD100 Polska 2025 list. Full-scope residential and hospitality interior design, complex renovations, bespoke joinery and art curation in Berlin, Warsaw, Vienna and across Europe.',
+          'High-end interior designer in Berlin, led by Kasia Kronberger and named to the AD100 Polska list in 2025 and 2027. Full-scope residential and hospitality interior design, design for complex renovations, bespoke joinery and art curation in Berlin, Warsaw, Vienna and across Europe.',
         url: siteUrl,
         logo: {
           '@type': 'ImageObject',
@@ -99,7 +99,8 @@ export default function SchemaOrg({ locale }: { locale: string }) {
         },
         award: [
           'AD100 Architectural Digest Poland 2025',
-          'Callwey Best of Interior 2026 — Nominee',
+          'AD100 Architectural Digest Poland 2027',
+          'Callwey Best of Interior 2026 — Recognition (Anerkennung)',
         ],
         sameAs: [
           'https://www.instagram.com/studio.bosko/',
@@ -107,6 +108,9 @@ export default function SchemaOrg({ locale }: { locale: string }) {
           'https://architecturaldigest.pl/ad100-2025-lista-najwazniejszych-architektow-i-projektantow-z-polski-i-ze-swiata/',
         ],
         subjectOf: [
+          { '@type': 'Book', name: 'Penthouse Syndrome', datePublished: '2026', publisher: { '@type': 'Organization', name: 'gestalten' } },
+          { '@type': 'Book', name: 'Vibrant Interiors', datePublished: '2025', publisher: { '@type': 'Organization', name: 'Loft Publications' } },
+          { '@type': 'Book', name: 'Contemporary Living Yearbook 2026', datePublished: '2025', publisher: { '@type': 'Organization', name: 'Beta-Plus' } },
           { '@type': 'Article', url: 'https://www.ad-magazin.de/article/zimmer-mit-dachschraege-einrichten-ideen-tipps' },
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/farbige-kuechen-20-ideen' },
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/wohnungen-in-berlin-kreuzberg' },
