@@ -121,6 +121,7 @@ export default function SchemaOrg({ locale }: { locale: string }) {
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/midcentury-wohnung-polen-pied-a-terre' },
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/farben-badezimmer-ideen' },
           { '@type': 'Article', url: 'https://www.ad-magazin.de/artikel/dachgeschosswohnung-mit-baumhaus-flair-familienzuhause-bunt-berlin' },
+          { '@type': 'Article', url: 'https://www.admiddleeast.com/story/this-earthy-toned-apartment-in-berlin-comes-alive-with-pops-of-colour' },
           { '@type': 'Article', url: 'https://architecturaldigest.pl/ad100-2025-lista-najwazniejszych-architektow-i-projektantow-z-polski-i-ze-swiata/' },
           { '@type': 'Article', url: 'https://www.architecturaldigest.com/gallery/this-berlin-penthouse-uses-color-to-create-a-vibrant-impact' },
           { '@type': 'Article', url: 'https://www.revistaad.es/galerias/este-atico-en-berlin-apuesta-por-el-color-como-lenguaje-emocional' },
