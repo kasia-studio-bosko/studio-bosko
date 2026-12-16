@@ -75,7 +75,7 @@ async function run() {
       'offeringBody_de[_key=="k25"].children[_key=="k26"].text':
         'Wir spezialisieren uns auf vollständige Wohnprojekte und begleiten jeden Prozessschritt mit Sorgfalt und Klarheit. Du brauchst einen Partner, der deinen persönlichen Stil versteht und ihn in ein unverwechselbares, zeitloses Interieur übersetzt — ohne operativen Aufwand deinerseits.',
       'projectTypes[_key=="k38"].body_de':
-        'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet.',
+        'Das Zuhause ist oft dein wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für dich und deine Familie steigern können. Durch durchdachte Raumplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet.',
       'projectTypes[_key=="k40"].body_de':
         'Wir kuratieren und beschaffen alles in deinem Namen — vom Sofa über Leuchten bis hin zu Kunstwerken und Dekorationselementen. Das kann bedeuten, ausgewählte Bestandsstücke mit neuen Funden zu vereinen — lokal in Auftrag gegeben oder weltweit beschafft.',
     })

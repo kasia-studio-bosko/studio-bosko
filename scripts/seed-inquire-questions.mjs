@@ -68,8 +68,8 @@ const formQuestions = [
     label_pl:  'Rodzaj usługi',
     required:  true,
     options: [
-      { _key: 's1', _type: 'dropdownOption', label_en: 'Full interior design',        label_de: 'Vollständige Innenarchitektur', label_pl: 'Pełny projekt wnętrz'   },
-      { _key: 's2', _type: 'dropdownOption', label_en: 'Interior design consultation', label_de: 'Innenarchitektur-Beratung',    label_pl: 'Konsultacja projektowa' },
+      { _key: 's1', _type: 'dropdownOption', label_en: 'Full interior design',        label_de: 'Vollständiges Interior Design', label_pl: 'Pełny projekt wnętrz'   },
+      { _key: 's2', _type: 'dropdownOption', label_en: 'Interior design consultation', label_de: 'Interior-Design-Beratung',    label_pl: 'Konsultacja projektowa' },
       { _key: 's3', _type: 'dropdownOption', label_en: 'Space planning',               label_de: 'Raumplanung',                  label_pl: 'Planowanie przestrzeni' },
       { _key: 's4', _type: 'dropdownOption', label_en: 'Furniture & styling',          label_de: 'Möbel & Styling',              label_pl: 'Meble i stylizacja'     },
       { _key: 's5', _type: 'dropdownOption', label_en: 'Other',                        label_de: 'Sonstiges',                    label_pl: 'Inne'                   },

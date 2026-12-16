@@ -33,19 +33,19 @@ export default function FAQSchema({ locale }: { locale: string }) {
     ],
     de: [
       {
-        name: 'Was macht ein Full-Service-Innenarchitekt?',
-        text: 'Ein Full-Service-Innenarchitekt übernimmt jede Phase Ihres Projekts — von der Raumplanung und Innenarchitektur über Materialspezifikationen, Möbelauswahl und Beschaffung bis hin zur Kunstkuration und Bauüberwachung. Bei Studio Bosko managen wir den gesamten Prozess, damit Sie nicht selbst zwischen Architekten, Handwerkern und Lieferanten koordinieren müssen.',
+        name: 'Was macht ein Full-Service-Interior-Designer?',
+        text: 'Ein Full-Service-Interior-Designer übernimmt jede Phase Ihres Projekts — von der Raumplanung und Grundrissgestaltung über Materialspezifikationen, Möbelauswahl und Beschaffung bis hin zur Kunstkuration und Bauüberwachung. Bei Studio Bosko managen wir den gesamten Prozess, damit Sie nicht selbst zwischen Architekten, Handwerkern und Lieferanten koordinieren müssen.',
       },
       {
-        name: 'Was kostet Innenarchitektur in Deutschland?',
-        text: 'Innenarchitektur-Honorare in Deutschland variieren je nach Umfang und Komplexität des Projekts. Full-Service-Innenarchitektur für eine Wohnungsrenovierung liegt typischerweise bei 150 bis 350 Euro pro Quadratmeter für Planungsleistungen, wobei die Gesamtprojektkosten (einschließlich Einrichtung und Bau) stark variieren. Studio Bosko erstellt für jedes Projekt eine detaillierte Budgetplanung.',
+        name: 'Was kostet Interior Design in Deutschland?',
+        text: 'Interior-Design-Honorare in Deutschland variieren je nach Umfang und Komplexität des Projekts. Full-Service-Interior-Design für eine Wohnungsrenovierung liegt typischerweise bei 150 bis 350 Euro pro Quadratmeter für Planungsleistungen, wobei die Gesamtprojektkosten (einschließlich Einrichtung und Bau) stark variieren. Studio Bosko erstellt für jedes Projekt eine detaillierte Budgetplanung.',
       },
       {
         name: 'Welche Projekte übernimmt Studio Bosko?',
         text: 'Wir spezialisieren uns auf umfassende Wohnprojekte: komplexe Wohnungs- und Haussanierungen, Innenausstattung für Neubauten sowie komplette Einrichtungs- und Kurationskonzepte. Wir arbeiten in Deutschland, Polen, Österreich und darüber hinaus. Wir übernehmen keine Einzelraum-Umgestaltungen, reines Styling oder Projekte ohne Umsetzungsbegleitung.',
       },
       {
-        name: 'Wie lange dauert ein Innenarchitektur-Projekt?',
+        name: 'Wie lange dauert ein Interior-Design-Projekt?',
         text: 'Die Dauer hängt vom Projektumfang ab. Eine vollständige Wohnungsrenovierung dauert typischerweise 6 bis 12 Monate vom ersten Konzept bis zum Einzug, einschließlich Entwurfsplanung, Bau und Einrichtung. Ein reines Einrichtungsprojekt kann in 3 bis 5 Monaten abgeschlossen werden. Wir erstellen bereits beim Erstgespräch einen detaillierten Zeitplan.',
       },
       {

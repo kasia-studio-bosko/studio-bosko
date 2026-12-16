@@ -136,7 +136,7 @@ async function main() {
       offeringHeadline_pl: 'Oferta',
 
       offeringBody_en: 'Studio Bosko is a Berlin-based interior design studio running full-scope residential projects across Europe — from historic renovations and high-end new builds in Berlin and Warsaw, to complete interior design and furnishing schemes in Germany, Austria and beyond. Founded by Kasia Kronberger, the studio focuses on custom residential and boutique commercial projects.',
-      offeringBody_de: 'Studio Bosko ist ein Berliner Innenarchitekturstudio, das umfassende Wohnprojekte in ganz Europa realisiert — von historischen Sanierungen und hochwertigen Neubauten in Berlin und Warschau bis hin zu kompletten Innenarchitektur- und Einrichtungskonzepten in Deutschland, Österreich und darüber hinaus.',
+      offeringBody_de: 'Studio Bosko ist ein Berliner Interior-Design-Studio, das umfassende Wohnprojekte in ganz Europa realisiert — von historischen Sanierungen und hochwertigen Neubauten in Berlin und Warschau bis hin zu kompletten Interior-Design- und Einrichtungskonzepten in Deutschland, Österreich und darüber hinaus.',
       offeringBody_pl: 'Studio Bosko to berlińskie studio projektowania wnętrz realizujące kompleksowe projekty mieszkaniowe w całej Europie — od historycznych renowacji i luksusowych nowych budynków w Berlinie i Warszawie, po pełne projekty wnętrz i aranżacji w Niemczech, Austrii i nie tylko.',
 
       offeringCta_en: 'Learn what we offer',
@@ -145,7 +145,7 @@ async function main() {
 
       // Testimonial (Lana)
       testimonialQuote_en: 'With Studio Bosko taking care of everything, we could lean back and enjoy our beautiful place. While initially unsure if interior design would be worth it, we now have no doubt that it added value to our place and enhanced our wellbeing.',
-      testimonialQuote_de: 'Da Studio Bosko sich um alles gekümmert hat, konnten wir zurücklehnen und unsere wunderschöne neue Wohnung genießen. Anfangs waren wir unsicher, ob Innenarchitektur den Aufwand wert ist — heute zweifeln wir keinen Moment daran.',
+      testimonialQuote_de: 'Da Studio Bosko sich um alles gekümmert hat, konnten wir zurücklehnen und unsere wunderschöne neue Wohnung genießen. Anfangs waren wir unsicher, ob Interior Design den Aufwand wert ist — heute zweifeln wir keinen Moment daran.',
       testimonialQuote_pl: 'Dzięki temu, że Studio Bosko zadbało o wszystko, mogliśmy się odprężyć i cieszyć pięknym miejscem. Początkowo nie byliśmy pewni, czy projektowanie wnętrz jest warte inwestycji — dziś nie mamy co do tego wątpliwości.',
       testimonialAuthor: 'Lana, homeowner and tech executive',
       testimonialImage: img(homepageTestimonialImg, 'Studio Bosko interior — Lana testimonial'),
@@ -166,10 +166,10 @@ async function main() {
 
       // SEO
       seoTitle_en: 'Studio Bosko — Interior Design Studio Berlin & Warsaw',
-      seoTitle_de: 'Studio Bosko — Innenarchitektur Studio Berlin & Warschau',
+      seoTitle_de: 'Studio Bosko — Interior-Design-Studio Berlin & Warschau',
       seoTitle_pl: 'Studio Bosko — Studio Projektowania Wnętrz Berlin i Warszawa',
       seoDescription_en: 'Full-scope residential interior design by Studio Bosko — Berlin, Warsaw & Vienna. Curated homes for discerning professionals. AD100 Polska 2025.',
-      seoDescription_de: 'Umfassende Wohnraum-Innenarchitektur von Studio Bosko — Berlin, Warschau & Wien. Charakterstarke Zuhause für anspruchsvolle Auftraggeber. AD100 Polska 2025.',
+      seoDescription_de: 'Umfassendes Interior Design für Wohnräume von Studio Bosko — Berlin, Warschau & Wien. Charakterstarke Zuhause für anspruchsvolle Auftraggeber. AD100 Polska 2025.',
       seoDescription_pl: 'Kompleksowe projektowanie wnętrz mieszkalnych — Berlin, Warszawa i Wiedeń. Charakterne wnętrza dla wymagających klientów. AD100 Polska 2025.',
     },
 
@@ -195,7 +195,7 @@ async function main() {
         'Led by Kasia Kronberger, Studio Bosko brings together structured precision and intuitive curation. Kasia\'s background spans education in business and trend forecasting, and international design experience across London, Florence, Barcelona, and Brussels. Her work is shaped by a global sensibility—layering modern craftsmanship, historical references, and joyful tension into interiors that are worldly and authentically evocative. She is recognised for creating spaces that start conversations: rooms rich with personality, intentional clashes, and emotional resonance—without ever feeling staged or overworked.',
       ),
       aboutBody_de: pt(
-        'Als AD100-ausgezeichnetes Innenarchitektur-Studio — nominiert von Architectural Digest Polska 2025 — arbeiten wir für Auftraggeber, die Kunst, Kultur und Handwerkskunst wirklich schätzen. Wir entwerfen vielschichtige, charakterstarke Zuhause mit einer klaren Haltung — selbstbewusst, kuratiert, unverwechselbar.',
+        'Als AD100-ausgezeichnetes Interior-Design-Studio — nominiert von Architectural Digest Polska 2025 — arbeiten wir für Auftraggeber, die Kunst, Kultur und Handwerkskunst wirklich schätzen. Wir entwerfen vielschichtige, charakterstarke Zuhause mit einer klaren Haltung — selbstbewusst, kuratiert, unverwechselbar.',
         'Praktikabilität und Alltagstauglichkeit sind uns ebenso wichtig. Jedes unserer Projekte ist vollständig individuell gestaltet — für das Leben, wie es wirklich gelebt wird. Denn großes Design wird nicht nur gesehen. Es wird gespürt.',
         'Unter der Leitung von Kasia Kronberger vereint Studio Bosko strukturelle Präzision mit intuitiver Kuration. Kasias Hintergrund umfasst Business und Trendforschung sowie internationale Designerfahrung in London, Florenz, Barcelona und Brüssel.',
       ),
@@ -247,10 +247,10 @@ async function main() {
 
       // SEO
       seoTitle_en: 'About Studio Bosko — Interior Designer Kasia Kronberger, Berlin',
-      seoTitle_de: 'Über Studio Bosko — Innenarchitektin Kasia Kronberger, Berlin',
+      seoTitle_de: 'Über Studio Bosko — Interior Designerin Kasia Kronberger, Berlin',
       seoTitle_pl: 'O Studio Bosko — Projektantka wnętrz Kasia Kronberger, Berlin',
       seoDescription_en: 'AD100-recognised interior design studio led by Kasia Kronberger. Based in Berlin, working internationally. Personality-driven homes crafted with curatorial instinct.',
-      seoDescription_de: 'AD100-ausgezeichnetes Innenarchitektur-Studio unter der Leitung von Kasia Kronberger. Berlin-basiert, international tätig. Räume mit Persönlichkeit und kuratorischer Präzision.',
+      seoDescription_de: 'AD100-ausgezeichnetes Interior-Design-Studio unter der Leitung von Kasia Kronberger. Berlin-basiert, international tätig. Räume mit Persönlichkeit und kuratorischer Präzision.',
       seoDescription_pl: 'Pracownia wyróżniona AD100, prowadzona przez Kasię Kronberger. Siedziba w Berlinie, projekty w całej Europie. Wnętrza z osobowością i kuratorską precyzją.',
     },
 
@@ -261,7 +261,7 @@ async function main() {
 
       // Hero Headline
       heroHeadline_en: "We're a full-service interior design practice based in Berlin and Warsaw, running projects internationally.",
-      heroHeadline_de: 'Full-Service Innenarchitektur — mit Sitz in Berlin und Warschau, tätig in ganz Europa.',
+      heroHeadline_de: 'Full-Service Interior Design — mit Sitz in Berlin und Warschau, tätig in ganz Europa.',
       heroHeadline_pl: 'Kompleksowa pracownia projektowania wnętrz — Berlin i Warszawa, projekty w całej Europie.',
 
       // Offering Body
@@ -277,8 +277,8 @@ async function main() {
 
       // Scope Items
       scopeItems: [
-        { _key: k(), label_en: 'Interior Architecture and Space Planning',        label_de: 'Innenarchitektur und Raumplanung',                      label_pl: 'Architektura wnętrz i planowanie przestrzeni' },
-        { _key: k(), label_en: 'Interior Design, Finish and Fixture Specifications', label_de: 'Innenarchitektur, Material- und Ausstattungsspezifikation', label_pl: 'Projektowanie wnętrz, specyfikacja wykończeń i armatury' },
+        { _key: k(), label_en: 'Interior Architecture and Space Planning',        label_de: 'Raumkonzept und Raumplanung',                      label_pl: 'Architektura wnętrz i planowanie przestrzeni' },
+        { _key: k(), label_en: 'Interior Design, Finish and Fixture Specifications', label_de: 'Interior Design, Material- und Ausstattungsspezifikation', label_pl: 'Projektowanie wnętrz, specyfikacja wykończeń i armatury' },
         { _key: k(), label_en: 'Construction Drawings, Bespoke Furnishing Specs',  label_de: 'Ausführungspläne, maßgeschneiderte Einrichtungsspezifikationen', label_pl: 'Rysunki wykonawcze, specyfikacje mebli na zamówienie' },
         { _key: k(), label_en: 'Furniture Selection and Procurement',               label_de: 'Möbelauswahl und -beschaffung',                           label_pl: 'Dobór i zakup mebli' },
         { _key: k(), label_en: 'Art Sourcing and Interior Curation',               label_de: 'Kunstbeschaffung und Innenraumkuration',                   label_pl: 'Pozyskiwanie sztuki i kuration wnętrza' },
@@ -305,7 +305,7 @@ async function main() {
           title_de: 'Komplexe Renovierung',
           title_pl: 'Złożona renowacja',
           body_en: "Home is often your most valued asset. We know how to unlock the potential of any property and increase its worth for you and your family. Through thoughtful architectural planning, tailored curation and professional fulfilment, our interiors are both function-forward and high-design. Thanks to our experience, problem-solving attitude as well as a trusted international network of craftspeople, we're ready to realise projects across whole Europe.",
-          body_de: 'Das Zuhause ist oft Ihr wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für Sie und Ihre Familie steigern können. Durch durchdachte Architekturplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet.',
+          body_de: 'Das Zuhause ist oft Ihr wertvollstes Gut. Wir wissen, wie wir das Potenzial jeder Immobilie freisetzen und ihren Wert für Sie und Ihre Familie steigern können. Durch durchdachte Raumplanung, maßgeschneiderte Kuration und professionelle Umsetzung sind unsere Interieurs sowohl funktional als auch hochkarätig gestaltet.',
           body_pl: 'Dom jest często Twoim najcenniejszym dobrem. Wiemy, jak uwolnić potencjał każdej nieruchomości i zwiększyć jej wartość dla Ciebie i Twojej rodziny. Przez przemyślane planowanie architektoniczne, indywidualną kurację i profesjonalną realizację nasze wnętrza są zarówno funkcjonalne, jak i wysokiej jakości.',
         },
         {
@@ -342,10 +342,10 @@ async function main() {
 
       // SEO
       seoTitle_en: 'Interior Design Services — Full-Scope Residential Projects | Studio Bosko',
-      seoTitle_de: 'Innenarchitektur-Leistungen — Wohnprojekte aus einer Hand | Studio Bosko',
+      seoTitle_de: 'Interior-Design-Leistungen — Wohnprojekte aus einer Hand | Studio Bosko',
       seoTitle_pl: 'Usługi projektowania wnętrz — kompleksowe projekty mieszkaniowe | Studio Bosko',
       seoDescription_en: 'Full-scope interior design services: space planning, bespoke specifications, procurement, art sourcing and project supervision. Berlin, Warsaw, Vienna and across Europe.',
-      seoDescription_de: 'Full-Service Innenarchitektur: Raumplanung, Materialspezifikation, Beschaffung, Kunstkuration und Baubegleitung. Berlin, Warschau, Wien und europaweit.',
+      seoDescription_de: 'Full-Service Interior Design: Raumplanung, Materialspezifikation, Beschaffung, Kunstkuration und Baubegleitung. Berlin, Warschau, Wien und europaweit.',
       seoDescription_pl: 'Kompleksowe projektowanie wnętrz: planowanie przestrzeni, specyfikacje, zakupy, pozyskiwanie sztuki i nadzór autorski. Berlin, Warszawa, Wiedeń i Europa.',
     },
 
@@ -398,7 +398,7 @@ async function main() {
       ],
 
       seoTitle_en: 'Start an Interior Design Project | Studio Bosko',
-      seoTitle_de: 'Innenarchitektur-Projekt anfragen | Studio Bosko',
+      seoTitle_de: 'Interior-Design-Projekt anfragen | Studio Bosko',
       seoTitle_pl: 'Rozpocznij projekt wnętrz | Studio Bosko',
       seoDescription_en: "Begin a conversation with Studio Bosko. We're welcoming new residential interior design projects across Berlin, Warsaw, Vienna and Europe for spring 2026.",
       seoDescription_de: 'Starten Sie ein Gespräch mit Studio Bosko. Wir nehmen neue Wohnprojekte in Berlin, Warschau, Wien und ganz Europa für Frühjahr 2026 an.',

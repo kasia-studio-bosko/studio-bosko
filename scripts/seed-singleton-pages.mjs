@@ -79,7 +79,7 @@ const docs = [
     _id:   'projectsPage',
     _type: 'projectsPage',
     seoTitleEn:       'Interior Design Projects — Berlin, Warsaw & Europe | Studio Bosko',
-    seoTitleDe:       'Innenarchitektur Projekte — Berlin, Warschau & Europa | Studio Bosko',
+    seoTitleDe:       'Interior-Design-Projekte — Berlin, Warschau & Europa | Studio Bosko',
     seoTitlePl:       'Projekty Wnętrz — Berlin, Warszawa i Europa | Studio Bosko',
     seoDescriptionEn: 'Portfolio of residential projects by Studio Bosko — penthouse renovations, high-end new builds and complete curation schemes across Berlin, Warsaw and Vienna.',
     seoDescriptionDe: 'Projektportfolio von Studio Bosko — Penthouse-Renovierungen, Neubauprojekte und vollständige Einrichtungskonzepte in Berlin, Warschau und Wien.',
@@ -98,7 +98,7 @@ const docs = [
     seoTitleDe:        'Impressum | Studio Bosko',
     seoTitlePl:        'Impressum | Studio Bosko',
     seoDescriptionEn:  'Legal notice for Studio Bosko interior design studio, Berlin.',
-    seoDescriptionDe:  'Rechtliche Hinweise für Studio Bosko Innenarchitekturstudio, Berlin.',
+    seoDescriptionDe:  'Rechtliche Hinweise für Studio Bosko Interior-Design-Studio, Berlin.',
     seoDescriptionPl:  'Nota prawna studia projektowania wnętrz Studio Bosko, Berlin.',
   },
 ]

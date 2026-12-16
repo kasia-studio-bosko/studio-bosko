@@ -72,7 +72,7 @@ const homepage = {
   seoDescription_en:
     'Personality-driven interiors layered with culture, wit and ease. Full-scope residential design in Berlin, Warsaw & Vienna. AD100 Polska 2025.',
   seoDescription_de:
-    'Räume mit Persönlichkeit, voller Kultur, Witz und Leichtigkeit. Umfassende Innenarchitektur in Berlin, Warschau & Wien. AD100 Polska 2025.',
+    'Räume mit Persönlichkeit, voller Kultur, Witz und Leichtigkeit. Umfassendes Interior Design in Berlin, Warschau & Wien. AD100 Polska 2025.',
   seoDescription_pl:
     'Wnętrza z osobowością: kultura, przekora i swoboda. Kompleksowe projekty wnętrz w Berlinie, Warszawie i Wiedniu. AD100 Polska 2025.',
 }
@@ -107,7 +107,7 @@ const studioPage = {
   seoDescription_en:
     'AD100-recognised interior design studio led by Kasia Kronberger. Based in Berlin and Warsaw, creating personality-driven homes across Europe.',
   seoDescription_de:
-    'AD100-Innenarchitekturstudio unter der Leitung von Kasia Kronberger. Aus Berlin und Warschau, mit Projekten in ganz Europa. Räume mit Persönlichkeit.',
+    'AD100-Interior-Design-Studio unter der Leitung von Kasia Kronberger. Aus Berlin und Warschau, mit Projekten in ganz Europa. Räume mit Persönlichkeit.',
 }
 
 // ── OFFERING ──────────────────────────────────────────────────────────────────
@@ -142,7 +142,7 @@ const offeringPage = {
   [item('projectTypes', 'k38', 'body_de')]:
     'Manche Zuhause brauchen versetzte Wände, andere einfach einen schärferen Blick. Wir leiten ganzheitliche Umgestaltungen, von Kernsanierungen, die den Raumfluss neu definieren, bis zu tiefgreifenden Material-Erneuerungen im bestehenden Grundriss. Dank unserer Erfahrung, unserer lösungsorientierten Haltung und eines verlässlichen internationalen Netzwerks von Handwerkern realisieren wir Projekte in ganz Europa.',
   [item('projectTypes', 'k39', 'body_de')]:
-    'Manche unserer liebsten Projekte beginnen mit einer leeren Leinwand. Wir übernehmen Dachgeschossausbauten, Neubauten an der Seite deiner Architekten und Rohbauten von Bauträgern. Mit emotionalen Materialkombinationen und fröhlichen Farbpaletten bringen wir haptische Energie in den Raum und decken das gesamte Spektrum der Innenarchitektur ab, damit aus dem nackten Rohbau vom ersten Tag an ein Zuhause mit unverwechselbarem Charakter wird.',
+    'Manche unserer liebsten Projekte beginnen mit einer leeren Leinwand. Wir übernehmen Dachgeschossausbauten, Neubauten an der Seite deiner Architekten und Rohbauten von Bauträgern. Mit emotionalen Materialkombinationen und fröhlichen Farbpaletten bringen wir haptische Energie in den Raum und decken das gesamte Spektrum des Interior Designs ab, damit aus dem nackten Rohbau vom ersten Tag an ein Zuhause mit unverwechselbarem Charakter wird.',
   [item('projectTypes', 'k40', 'title_pl')]: 'Butikowe obiekty komercyjne',
 
   [item('scopeItems', 'k29', 'label_de')]: 'Interior-Konzept, Raumplanung und architektonische Lichtplanung',
@@ -159,7 +159,7 @@ const offeringPage = {
   seoDescription_en:
     'Full-scope interior design: spatial planning, custom joinery, vintage & art sourcing, procurement and site direction. Berlin, Warsaw, Vienna & across Europe.',
   seoDescription_de:
-    'Full-Service Innenarchitektur: Raumplanung, Einbauten, Vintage- und Kunstkuration, Beschaffung und Baubegleitung. Berlin, Warschau, Wien und europaweit.',
+    'Full-Service Interior Design: Raumplanung, Einbauten, Vintage- und Kunstkuration, Beschaffung und Baubegleitung. Berlin, Warschau, Wien und europaweit.',
   seoDescription_pl:
     'Kompleksowe projektowanie wnętrz: planowanie, zabudowy, vintage i sztuka, zakupy oraz nadzór autorski. Berlin, Warszawa, Wiedeń i cała Europa.',
 }
