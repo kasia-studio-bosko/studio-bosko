@@ -172,28 +172,28 @@ const projectFullFields = `
 
 export async function getAllProjects(locale = 'en'): Promise<Project[]> {
   return sanityClient.fetch(
-    `*[_type == "project"] | order(order asc, year desc) { ${projectListFields} }`,
+    `*[_type == "project" && !(_id in path("drafts.**"))] | order(order asc, year desc) { ${projectListFields} }`,
     { locale }
   )
 }
 
 export async function getFeaturedProjects(locale = 'en'): Promise<Project[]> {
   return sanityClient.fetch(
-    `*[_type == "project" && featured == true] | order(order asc) [0...6] { ${projectListFields} }`,
+    `*[_type == "project" && !(_id in path("drafts.**")) && featured == true] | order(order asc) [0...6] { ${projectListFields} }`,
     { locale }
   )
 }
 
 export async function getProjectBySlug(slug: string, locale = 'en'): Promise<Project | null> {
   return sanityClient.fetch(
-    `*[_type == "project" && slug.current == $slug][0] { ${projectFullFields} }`,
+    `*[_type == "project" && !(_id in path("drafts.**")) && slug.current == $slug][0] { ${projectFullFields} }`,
     { slug, locale }
   )
 }
 
 export async function getAllProjectSlugs(): Promise<string[]> {
   const projects = await sanityClient.fetch(
-    `*[_type == "project"] { "slug": slug.current }`
+    `*[_type == "project" && !(_id in path("drafts.**"))] { "slug": slug.current }`
   )
   return projects.map((p: { slug: string }) => p.slug)
 }

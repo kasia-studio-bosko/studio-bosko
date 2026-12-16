@@ -59,7 +59,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     slugs = await getAllProjectSlugs()
   } catch {
     slugs = ['chroma-penthouse', 'zander-rooftop', 'casa-norte', 'time-travel',
-             'haus-giebelgarten', 'westend-rose', 'wilhelm-lane', 'side-to-side', 'ballet-school']
+             'haus-giebelgarten', 'westend-rose', 'ballet-school', 'canopy-house']
   }
 
   for (const slug of slugs) {

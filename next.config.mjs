@@ -7,8 +7,9 @@ const PROPOSALS_ORIGIN = process.env.PROPOSALS_ORIGIN || 'https://bosko-proposal
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    // Serve modern formats (AVIF → WebP → JPEG) automatically
-    formats: ['image/avif', 'image/webp'],
+    // Resize photos on the Sanity CDN instead of Vercel Image Optimization
+    loader: 'custom',
+    loaderFile: './lib/image-loader.ts',
     // Standard breakpoints + extra retina sizes
     deviceSizes: [640, 750, 828, 1080, 1200, 1440, 1920, 2560, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384, 512],
