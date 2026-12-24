@@ -197,7 +197,7 @@
     "serviceLabel": "Jakie usługi Studio Bosko Cię interesują?",
     "serviceOptions": ["Renowacja i aranżacja", "Aranżacja i kuratorski dobór sztuki"],
     "budgetLabel": "Jaki jest Twój planowany budżet inwestycyjny?",
-    "budgetOptions": ["Poniżej 50 000 €", "50 000–100 000 €", "100 000–150 000 €", "150 000–250 000 €", "Powyżej 250 000 €", "Do ustalenia"],
+    "budgetOptions": ["100 000–150 000 €", "150 000–250 000 €", "250 000–400 000 €", "Powyżej 400 000 €", "Do ustalenia"],
     "messageLabel": "Opowiedz nam o swoim projekcie",
     "submitButton": "Wyślij zapytanie"
   },

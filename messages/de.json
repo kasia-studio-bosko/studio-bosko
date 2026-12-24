@@ -197,7 +197,7 @@
     "serviceLabel": "Welche Leistungen von Studio Bosko interessieren dich?",
     "serviceOptions": ["Renovierung & Einrichtung", "Einrichtung & Kunstkuration"],
     "budgetLabel": "Wie hoch ist dein geplantes Investitionsbudget?",
-    "budgetOptions": ["Unter 50.000 €", "50.000–100.000 €", "100.000–150.000 €", "150.000–250.000 €", "Über 250.000 €", "Auf Anfrage"],
+    "budgetOptions": ["100.000–150.000 €", "150.000–250.000 €", "250.000–400.000 €", "Über 400.000 €", "Auf Anfrage"],
     "messageLabel": "Erzähl uns von deinem Projekt",
     "submitButton": "Anfrage senden"
   },

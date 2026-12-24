@@ -197,7 +197,7 @@
     "serviceLabel": "What type of Studio Bosko services are you interested in?",
     "serviceOptions": ["Renovating & Furnishing", "Furnishing & Art Curation"],
     "budgetLabel": "What is your planned interior investment to achieve your goals?",
-    "budgetOptions": ["Under 50K €", "50–100K €", "100–150K €", "150–250K €", "250K €+", "Let's discuss"],
+    "budgetOptions": ["100–150K €", "150–250K €", "250–400K €", "400K €+", "Let's discuss"],
     "messageLabel": "Tell us about your project",
     "submitButton": "Send Inquiry"
   },

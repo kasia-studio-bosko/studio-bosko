@@ -50,6 +50,11 @@ const OUTDATED_HEADLINES = new Set([
   'Przyjmujemy zapytania na zimę 2027 i kolejne miesiące.',
 ])
 
+// Same idea for the budget question: while Sanity still lists the old lowest
+// range, the options from messages/*.json are shown. Once that range is removed
+// in Sanity, the options there take over again.
+const OUTDATED_BUDGET_OPTIONS = new Set(['50–100K €', '50.000–100.000 €', '50 000–100 000 €'])
+
 const FALLBACK_SIDE_IMAGE = 'https://framerusercontent.com/images/BLcEb8zhESV8vCYUNx12PnA9d5c.jpg'
 
 export default async function InquirePage({
@@ -68,6 +73,11 @@ export default async function InquirePage({
   const heroHeading  = cmsHeadline && !OUTDATED_HEADLINES.has(cmsHeadline)
     ? cmsHeadline
     : t('heroHeading')
+  const formQuestions = sanity?.formQuestions?.map((q) =>
+    q.fieldId === 'investment' && q.options?.some((o) => OUTDATED_BUDGET_OPTIONS.has(o.label.trim()))
+      ? { ...q, options: (t.raw('budgetOptions') as string[]).map((label) => ({ label })) }
+      : q
+  )
   const heroBody     = sanity?.subtext  ?? t('heroBody')
   const sideImageUrl = sanity?.sideImage?.asset?._ref
     ? urlFor(sanity.sideImage).auto('format').url()
@@ -91,7 +101,7 @@ export default async function InquirePage({
           </ScrollReveal>
           <ScrollReveal delay={200}>
             <InquireForm
-              formQuestions={sanity?.formQuestions}
+              formQuestions={formQuestions}
               labelFirstName={sanity?.labelFirstName}
               labelLastName={sanity?.labelLastName}
               labelEmail={sanity?.labelEmail}
