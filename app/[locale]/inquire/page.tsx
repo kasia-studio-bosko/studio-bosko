@@ -41,6 +41,15 @@ export async function generateMetadata({
 
 export const revalidate = 3600
 
+// Headlines still stored in Sanity that are out of date. When one of these comes
+// back, the text from messages/*.json is shown instead. Any new headline
+// published in Sanity takes over again automatically.
+const OUTDATED_HEADLINES = new Set([
+  "We're currently welcoming inquiries for winter 2027 and beyond.",
+  'Wir freuen uns auf Anfragen für Winter 2027 und darüber hinaus.',
+  'Przyjmujemy zapytania na zimę 2027 i kolejne miesiące.',
+])
+
 const FALLBACK_SIDE_IMAGE = 'https://framerusercontent.com/images/BLcEb8zhESV8vCYUNx12PnA9d5c.jpg'
 
 export default async function InquirePage({
@@ -55,7 +64,10 @@ export default async function InquirePage({
     getInquirePageContent(locale),
   ])
 
-  const heroHeading  = sanity?.headline ?? t('heroHeading')
+  const cmsHeadline  = sanity?.headline?.trim()
+  const heroHeading  = cmsHeadline && !OUTDATED_HEADLINES.has(cmsHeadline)
+    ? cmsHeadline
+    : t('heroHeading')
   const heroBody     = sanity?.subtext  ?? t('heroBody')
   const sideImageUrl = sanity?.sideImage?.asset?._ref
     ? urlFor(sanity.sideImage).auto('format').url()
