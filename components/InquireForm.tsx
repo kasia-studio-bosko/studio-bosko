@@ -13,6 +13,9 @@ import type { FormQuestion } from '@/lib/sanity/queries'
  */
 const RESERVED_FIELD_IDS = new Set(['firstname', 'lastname', 'email'])
 
+/** Same check as app/api/inquire/route.ts */
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
 /**
  * Hardcoded fallback questions — rendered only when Sanity is unreachable
  * and no CMS questions are provided.  Mirrors the original static form.
@@ -57,17 +60,52 @@ export default function InquireForm({
   const [dynamicFields, setDynamicFields] = useState<Record<string, string>>({})
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
-  const setField = (fieldId: string, value: string) =>
+  // fieldId -> error message, filled when someone tries to send an incomplete form
+  const [errors, setErrors] = useState<Record<string, string>>({})
+
+  const clearError = (fieldId: string) =>
+    setErrors((prev) => {
+      if (!prev[fieldId]) return prev
+      const next = { ...prev }
+      delete next[fieldId]
+      return next
+    })
+
+  const setField = (fieldId: string, value: string) => {
     setDynamicFields((prev) => ({ ...prev, [fieldId]: value }))
+    clearError(fieldId)
+  }
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
+    const form = e.currentTarget as HTMLFormElement
+
+    // Every question marked with * must be answered (spaces don't count)
+    const found: Record<string, string> = {}
+    if (!firstName.trim()) found.firstName = t('errorRequired')
+    if (!lastName.trim())  found.lastName  = t('errorRequired')
+    if (!email.trim())     found.email     = t('errorRequired')
+    else if (!EMAIL_PATTERN.test(email.trim())) found.email = t('errorEmail')
+    for (const q of questions) {
+      if (q.required && !(dynamicFields[q.fieldId] ?? '').trim()) found[q.fieldId] = t('errorRequired')
+    }
+    setErrors(found)
+    if (Object.keys(found).length > 0) {
+      setStatus('idle')
+      // Take the visitor to the first unanswered question
+      const first = Array.from(form.elements).find(
+        (el) => (el as HTMLInputElement).name in found
+      ) as HTMLElement | undefined
+      first?.focus()
+      return
+    }
+
     setStatus('loading')
     try {
       const res = await fetch('/api/inquire', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ firstName, lastName, email, ...dynamicFields }),
+        body: JSON.stringify({ ...dynamicFields, firstName: firstName.trim(), lastName: lastName.trim(), email: email.trim() }),
       })
       if (res.ok) {
         router.push('/thankyou')
@@ -85,6 +123,18 @@ export default function InquireForm({
 
   const selectClass =
     'w-full bg-transparent border-b border-[#ede8e2]/25 py-3.5 text-[15px] font-cadiz text-[#ede8e2] focus:outline-none focus:border-[#ede8e2]/70 transition-colors duration-200 appearance-none cursor-pointer'
+
+  const errorProps = (fieldId: string) =>
+    errors[fieldId]
+      ? { 'aria-invalid': true, 'aria-describedby': `${fieldId}-error` }
+      : {}
+  const errorBorder = (fieldId: string) => (errors[fieldId] ? '!border-red-400' : '')
+  const errorText = (fieldId: string) =>
+    errors[fieldId] ? (
+      <p id={`${fieldId}-error`} className="mt-2 text-sm font-cadiz text-red-400">
+        {errors[fieldId]}
+      </p>
+    ) : null
 
   // Decide which questions to render
   // formQuestions == null  → CMS unavailable or field not set → use legacy fallback
@@ -128,38 +178,50 @@ export default function InquireForm({
 
       {/* ── Fixed contact fields ── */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        <input
-          type="text"
-          name="firstName"
-          value={firstName}
-          onChange={(e) => setFirstName(e.target.value)}
-          placeholder={`${labelFirstName ?? t('formFirstName')}*`}
-          required
-          className={inputClass}
-          autoComplete="given-name"
-        />
-        <input
-          type="text"
-          name="lastName"
-          value={lastName}
-          onChange={(e) => setLastName(e.target.value)}
-          placeholder={`${labelLastName ?? t('formLastName')}*`}
-          required
-          className={inputClass}
-          autoComplete="family-name"
-        />
+        <div>
+          <input
+            type="text"
+            name="firstName"
+            value={firstName}
+            onChange={(e) => { setFirstName(e.target.value); clearError('firstName') }}
+            placeholder={`${labelFirstName ?? t('formFirstName')}*`}
+            required
+            className={`${inputClass} ${errorBorder('firstName')}`}
+            {...errorProps('firstName')}
+            autoComplete="given-name"
+          />
+          {errorText('firstName')}
+        </div>
+        <div>
+          <input
+            type="text"
+            name="lastName"
+            value={lastName}
+            onChange={(e) => { setLastName(e.target.value); clearError('lastName') }}
+            placeholder={`${labelLastName ?? t('formLastName')}*`}
+            required
+            className={`${inputClass} ${errorBorder('lastName')}`}
+            {...errorProps('lastName')}
+            autoComplete="family-name"
+          />
+          {errorText('lastName')}
+        </div>
       </div>
 
-      <input
-        type="email"
-        name="email"
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-        placeholder={`${labelEmail ?? t('formEmail')}*`}
-        required
-        className={inputClass}
-        autoComplete="email"
-      />
+      <div>
+        <input
+          type="email"
+          name="email"
+          value={email}
+          onChange={(e) => { setEmail(e.target.value); clearError('email') }}
+          placeholder={`${labelEmail ?? t('formEmail')}*`}
+          required
+          className={`${inputClass} ${errorBorder('email')}`}
+          {...errorProps('email')}
+          autoComplete="email"
+        />
+        {errorText('email')}
+      </div>
 
       {/* ── Dynamic questions from CMS ── */}
       {(questions ?? []).map((q) => {
@@ -168,29 +230,34 @@ export default function InquireForm({
 
         if (q.fieldType === 'textarea') {
           return (
+            <div key={q.fieldId}>
             <textarea
-              key={q.fieldId}
               name={q.fieldId}
               value={value}
               onChange={(e) => setField(q.fieldId, e.target.value)}
               placeholder={placeholder}
               required={q.required}
               rows={6}
-              className={`${inputClass} resize-none`}
+              className={`${inputClass} resize-none ${errorBorder(q.fieldId)}`}
+              {...errorProps(q.fieldId)}
             />
+            {errorText(q.fieldId)}
+            </div>
           )
         }
 
         if (q.fieldType === 'select') {
           const opts = q.options ?? []
           return (
-            <div key={q.fieldId} className="relative">
+            <div key={q.fieldId}>
+            <div className="relative">
               <select
                 name={q.fieldId}
                 value={value}
                 onChange={(e) => setField(q.fieldId, e.target.value)}
                 required={q.required}
-                className={`${selectClass} ${!value ? 'text-[#ede8e2]/40' : ''}`}
+                className={`${selectClass} ${!value ? 'text-[#ede8e2]/40' : ''} ${errorBorder(q.fieldId)}`}
+                {...errorProps(q.fieldId)}
               >
                 <option value="" disabled className="bg-[#2d1d17] text-[#ede8e2]">
                   {placeholder}
@@ -205,22 +272,27 @@ export default function InquireForm({
                 ↓
               </div>
             </div>
+            {errorText(q.fieldId)}
+            </div>
           )
         }
 
         // text | tel
         return (
+          <div key={q.fieldId}>
           <input
-            key={q.fieldId}
             type={q.fieldType}
             name={q.fieldId}
             value={value}
             onChange={(e) => setField(q.fieldId, e.target.value)}
             placeholder={placeholder}
             required={q.required}
-            className={inputClass}
+            className={`${inputClass} ${errorBorder(q.fieldId)}`}
             autoComplete={q.fieldType === 'tel' ? 'tel' : undefined}
+            {...errorProps(q.fieldId)}
           />
+          {errorText(q.fieldId)}
+          </div>
         )
       })}
 
@@ -233,6 +305,11 @@ export default function InquireForm({
         >
           {status === 'loading' ? '…' : (labelSubmit ?? t('submitButton'))}
         </button>
+        {Object.keys(errors).length > 0 && (
+          <p role="alert" className="text-sm font-cadiz text-red-400">
+            {t('errorIncomplete')}
+          </p>
+        )}
         {status === 'error' && (
           <p className="text-sm font-cadiz text-red-400">
             {t('formError')}

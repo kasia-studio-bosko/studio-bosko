@@ -53,7 +53,7 @@ const OUTDATED_HEADLINES = new Set([
 // Same idea for the budget question: while Sanity still lists the old lowest
 // range, the options from messages/*.json are shown. Once that range is removed
 // in Sanity, the options there take over again.
-const OUTDATED_BUDGET_OPTIONS = new Set(['50–100K €', '50.000–100.000 €', '50 000–100 000 €'])
+const isOutdatedBudgetOption = (label: string) => /^50\D/.test(label.trim())
 
 const FALLBACK_SIDE_IMAGE = 'https://framerusercontent.com/images/BLcEb8zhESV8vCYUNx12PnA9d5c.jpg'
 
@@ -74,7 +74,7 @@ export default async function InquirePage({
     ? cmsHeadline
     : t('heroHeading')
   const formQuestions = sanity?.formQuestions?.map((q) =>
-    q.fieldId === 'investment' && q.options?.some((o) => OUTDATED_BUDGET_OPTIONS.has(o.label.trim()))
+    q.fieldId === 'investment' && q.options?.some((o) => isOutdatedBudgetOption(o.label ?? ''))
       ? { ...q, options: (t.raw('budgetOptions') as string[]).map((label) => ({ label })) }
       : q
   )
